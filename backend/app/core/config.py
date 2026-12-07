@@ -20,6 +20,8 @@ class Settings(BaseSettings):
     app_env: str = "development"
     database_url: str = ""
     cors_origins: list[str] | str = ["http://localhost:3000"]
+    youtube_api_key: str = ""
+    rate_limit_per_minute: int = 120
 
     @field_validator("cors_origins", mode="before")
     @classmethod
